@@ -113,5 +113,5 @@ MIT — see [`LICENSE`](LICENSE) for details.
 ---
 
 <div align="center">
-Built by <a href="https://github.com/ACEGX25">Sakai Jin</a>
+Built by <a href="https://github.com/ACEGX25">Geetesh</a>
 </div>
